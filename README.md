@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Siddharth K</h1>
 <h3 align="center">AI & Data Science Undergraduate | AI/ML Developer | Backend Engineer | Problem Solver</h3>
 
+-  My Portfolio : https://siddharth-kancharla.vercel.app/
+
 - 🔭 I’m currently working on [🧠 EEG Signals to FMRI scans](https://github.com/Siddharth-k7/EEG-to-FMRI)
 
 - 📫 How to reach me **siddharth.k15138@gmail.com**
